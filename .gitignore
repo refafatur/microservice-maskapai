@@ -1,0 +1,36 @@
+# Laravel
+api/vendor/
+api/node_modules/
+api/.env
+api/.env.*.php
+api/.env.*.backup
+api/.phpunit.result.cache
+api/storage/
+api/bootstrap/cache/
+
+# Next.js
+ui/.next/
+ui/out/
+ui/node_modules/
+ui/.env.local
+ui/.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Docker
+.docker/
+
+# Environment files
+.env
+.env.local
+.env.*.local
